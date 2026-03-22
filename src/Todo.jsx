@@ -69,7 +69,7 @@ function Todo(){
             onChange={updateTask}
           />
           <button className="add-btn" onClick={listItems}>
-            Add
+            Add Task
           </button>
           <ul>
             {list.map((i) => {
